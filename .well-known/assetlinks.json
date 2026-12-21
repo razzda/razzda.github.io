@@ -12,7 +12,7 @@
     "target": {
       "namespace": "android_app",
       "package_name": "dk.regionoest.kompas.test",
-      "sha256_cert_fingerprints": ["20:E8:D5:76:D8:D6:90:8E:CB:B9:8E:CD:62:7A:7F:31:B5:37:90:BC:53:B1:3A:1C:74:E6:2C:E0:F9:03:3D:00"]
+      "sha256_cert_fingerprints": ["98:43:83:58:ED:F3:8E:C8:00:CA:39:4A:3B:7B:F3:E2:D3:E8:74:F0:9D:CF:35:65:05:A8:05:1B:AE:E8:11:EE"]
     }
   }
 ]
